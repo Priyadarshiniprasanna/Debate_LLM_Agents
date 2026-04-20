@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic>=2.0
+python-dotenv
+psycopg2-binary
+redis
+langgraph
+openai
+httpx
+celery
